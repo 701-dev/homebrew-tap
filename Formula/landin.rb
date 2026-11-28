@@ -13,6 +13,7 @@ class Landin < Formula
 
   on_macos do
     depends_on arch: :arm64
+    depends_on macos: :tahoe
 
     on_arm do
       url "https://github.com/701-dev/Landin/releases/download/v0.2.11/landin-0.2.11-aarch64-darwin.tar.gz"
