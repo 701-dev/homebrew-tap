@@ -16,19 +16,19 @@ class Landin < Formula
     depends_on macos: :tahoe
 
     on_arm do
-      url "https://github.com/701-dev/Landin/releases/download/v0.2.13/landin-0.2.13-aarch64-darwin.tar.gz"
-      sha256 "9c5ba12733a35cde4b5fffc356da07d7f9fd5326432fa8cdc954e054a251cbfc"
+      url "https://github.com/701-dev/Landin/releases/download/v0.2.14/landin-0.2.14-aarch64-darwin.tar.gz"
+      sha256 "5906102988936ed8f6d052e65015834f030ab1d9a670326c2dcdc879c1e7fedf"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/701-dev/Landin/releases/download/v0.2.13/landin-0.2.13-aarch64-linux.tar.gz"
-      sha256 "b3d916f31f4cd7bc2dc2e1d537e301b8bd981038cd40cb36a80c85600d129a2d"
+      url "https://github.com/701-dev/Landin/releases/download/v0.2.14/landin-0.2.14-aarch64-linux.tar.gz"
+      sha256 "34ce3951a9ae91d41a5f9ed03b28b438ea92aa447013e29bf9b67f34a3697bf0"
     end
     on_intel do
-      url "https://github.com/701-dev/Landin/releases/download/v0.2.13/landin-0.2.13-x86_64-linux.tar.gz"
-      sha256 "b9ea1cb7ffdf3e88b1db449c7b4c51749e0dcb063eec92bed57b69cf722ac4ff"
+      url "https://github.com/701-dev/Landin/releases/download/v0.2.14/landin-0.2.14-x86_64-linux.tar.gz"
+      sha256 "e21edf24f54cba80bfdd5f2c4c92f829841ae93bda49a95df1953a3152510943"
     end
   end
 
